@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digvijay Kalikate Portfolio</title>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      color: #fff;
+      background: #0f0f0f;
+      position: relative;
+      z-index: 1;
+      padding-bottom: 60px;
+    }
+
+    .background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle, #1e1e1e, #ba6666);
+      animation: bgFade 10s ease-in-out infinite alternate;
+      z-index: -1;
+    }
+
+    @keyframes bgFade {
+      0% { background: radial-gradient(circle, #1e1e1e, #000); }
+      100% { background: radial-gradient(circle, #2c2c2c, #121212); }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+      animation: slideIn 5s ease-out;
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(-50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #00ffff;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #00ffff;
+      margin: 20px auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    nav {
+      text-align: center;
+      padding: 15px;
+      background-color: rgba(0, 0, 0, 0.6);
+      position: fixed;
+      top: 0;
+      right: 10px;
+      z-index: 10;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #00ffff;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px #00ffff;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .fade-section {
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    .fade-section:nth-child(2) { animation-delay: 0.3s; }
+    .fade-section:nth-child(3) { animation-delay: 0.6s; }
+    .fade-section:nth-child(4) { animation-delay: 0.9s; }
+    .fade-section:nth-child(5) { animation-delay: 1.2s; }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .skills li {
+      display: inline-block;
+      margin: 8px;
+      padding: 8px 15px;
+      border: 2px solid #00ffff;
+      border-radius: 20px;
+      transition: 0.3s ease;
+      font-size: 1em;
+    }
+
+    .skills li i {
+      margin-right: 8px;
+    }
+
+    .skills li:hover {
+      background: #00ffff;
+      color: #000;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #00ffff;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #00ffff; }
+      to { text-shadow: 0 0 20px #00ffff; }
+    }
+  </style>
+</head>
+<body>
+  <div class="background"></div>
+
+  <header class="animate-header">
+    <!-- Profile Image -->
+    <img src="c:\Users\digvi\OneDrive\Pictures\ME!.jpg" alt="Profile Photo" class="profile-photo" />
+    <h1>Digvijay Kalikate</h1>
+    <p>Web Developer | Python Programmer | Data Analyst</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade-section">
+    <h2>About Me</h2>
+    <p>I am a passionate Full Stack Python Developer who enjoys transforming ideas into functional, efficient, and user-friendly web applications. With a strong foundation in Python and frontend technologies, I strive to write clean, maintainable code and continuously improve my skills.</p>
+  </section>
+
+  <section id="projects" class="fade-section">
+    <h2>Projects</h2>
+    <ol>
+      <li><strong>Portfolio Website:</strong> This website showcasing my work.</li>
+      <li><strong>AI Powered Mental health Chatbot:</strong> Built to give user a mental support and comfort.</li>
+      <li><strong>Financial Metrics Analysis Measuring Business Success:</strong> Power BI project showing sales analysis.</li>
+    </ol>
+  </section>
+
+  <section id="skills" class="fade-section">
+    <h2>Skills</h2>
+    <ol class="skills">
+      <li><i class="fab fa-html5"></i>HTML</li>
+      <li><i class="fab fa-css3-alt"></i>CSS</li>
+      <li><i class="fas fa-database"></i>SQL</li>
+      <li><i class="fab fa-python"></i>Python</li>
+      <li><i class="fas fa-cloud"></i>Cloud Computing</li>
+      <li><i class="fas fa-chart-line"></i>R Programming</li>
+    </ol>
+  </section>
+
+  <section id="contact" class="fade-section">
+    <h2>Contact Me</h2>
+    <p>Email: digvijaykalikate2123@gmail.com</p>
+    <p>LinkedIn: <a href="linkedin.com/in/digvijay-kalikate-48bbb2259" target="_blank">linkedin.com/in/digvijay-kalikate</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Digvijay Kalikate. All rights reserved.</p>
+  </footer>
+</body>
+</html>
